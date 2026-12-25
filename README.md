@@ -3,7 +3,6 @@
 
 ### What I’m focused on
 - 💻 Building full-stack applications with a focus on performance.
-- 🧠 Exploring system design, distributed systems and search engines.
 - 🚀 Turning ideas into production-ready software.
 
 <h3>🛠 Tech Stack</h3>
